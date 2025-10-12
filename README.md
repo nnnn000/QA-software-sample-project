@@ -34,14 +34,16 @@ The project follows a standard Cypress structure with key elements organized as 
 
 .
 |-- cypress/
-|   |-- downloads/          # Ignored by Git (Files downloaded during tests)
+|   |-- downloads/          # 🚫 Ignored by Git (Files downloaded during tests)
 |   |-- e2e/                # E2E Test Scripts (.cy.js)
-|   |-- fixtures/           
-|   `-- support/            # Custom Commands and global configurations 
+|   |-- fixtures/           # JSON files for storing reusable Test Data
+|   |-- support/            # Custom Commands and global configurations
+|   |-- videos/             # 🚫 Ignored by Git (Test recording files)
+|   `-- screenshots/        # 🚫 Ignored by Git (Files captured on failure)
 |
-|-- node_modules/           # Ignored by Git (Project dependencies)
+|-- node_modules/           # 🚫 Ignored by Git (Project dependencies)
 |
-|-- .env                    # Ignored by Git (Sensitive Environment Variables)
+|-- .env                    # 🔒 Ignored by Git (Sensitive Environment Variables)
 |-- .gitignore              # Defines files and folders to ignore
 |-- cypress.config.js       # Main Cypress configuration and env loading logic
 |-- package.json            # Defines dependencies and custom npm scripts

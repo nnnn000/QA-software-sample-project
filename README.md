@@ -1,6 +1,6 @@
 # 📄 Swag Labs Login testing
 
-![Test Cases](https://docs.google.com/spreadsheets/d/1KajMcFIM-DAswB_lGCLtwTJqNz3KFeLW58RPH5nTNBo/edit?usp=sharing)
+[![Test Cases](https://img.shields.io/badge/Test%20Cases-Google%20Sheets-blue)](https://docs.google.com/spreadsheets/d/1KajMcFIM-DAswB_lGCLtwTJqNz3KFeLW58RPH5nTNBo/edit?usp=drive_link)
 
 ---
 

@@ -6,13 +6,12 @@
 
 ## 🚀 Overview
 
-This project serves as a comprehensive demonstration of my Software Testing skills, encompassing both **Automated Testing** (E2E) and **Manual Test Case Management**. The primary objective is to test the **[ระบุชื่อแอปพลิเคชันหรือฟีเจอร์ที่โปรเจกต์นี้เน้นทดสอบ เช่น "Login Process and the E-commerce Checkout Workflow on a Demo Application"]**.
+This project serves as a comprehensive demonstration of my Software Testing skills, encompassing both **Automated Testing** (E2E) and **Manual Test Case Management**. The primary objective is to test the **Login Process on a Demo Application"]**.
 
 ### 🎯 Project Highlights
 
 * **Cypress E2E Automation:** Developed robust test suites covering key application workflows.
 * **Best Practices:** Implemented **Environment Variables** using the `.env` file and accessed them via `Cypress.env()` for secure configuration management.
-* **Organized Test Data:** Utilized Cypress Fixtures (`.json`) for efficient and reusable test data management.
 * **Comprehensive Manual Test Cases:** Documented detailed Manual Test Cases, including steps and expected results, using Google Sheets.
 
 ---
@@ -33,15 +32,20 @@ This project serves as a comprehensive demonstration of my Software Testing skil
 
 The project follows a standard Cypress structure with key elements organized as follows:
 
-| Folder/File | Purpose |
-| :--- | :--- |
-| `cypress/e2e` | Contains the E2E Test Scripts (`.cy.js`) for running automation. |
-| `cypress/fixtures` | JSON files for storing reusable, structured Test Data. |
-| `cypress/support` | Files for Custom Commands and global configurations loaded before tests. |
-| `cypress.config.js` | The main Cypress configuration file, including logic for loading Environment Variables. |
-| **`.env`** | File for defining sensitive environment-specific variables **(Ignored by Git)**. |
-| `package.json` | Defines project dependencies and custom npm scripts. |
-
+.
+|-- cypress/
+|   |-- downloads/          # Ignored by Git (Files downloaded during tests)
+|   |-- e2e/                # E2E Test Scripts (.cy.js)
+|   |-- fixtures/           
+|   `-- support/            # Custom Commands and global configurations 
+|
+|-- node_modules/           # Ignored by Git (Project dependencies)
+|
+|-- .env                    # Ignored by Git (Sensitive Environment Variables)
+|-- .gitignore              # Defines files and folders to ignore
+|-- cypress.config.js       # Main Cypress configuration and env loading logic
+|-- package.json            # Defines dependencies and custom npm scripts
+`-- package-lock.json       # Locks dependency versions for consistent builds
 ---
 
 ## ⚙️ Setup and Run Instructions
@@ -56,6 +60,8 @@ The project follows a standard Cypress structure with key elements organized as 
 2.  Install all required dependencies:
     ```bash
     npm install
+    npm install cypress --save-dev
+    npm install dotenv
     ```
 
 ### 2. Environment Variables Configuration
@@ -64,9 +70,10 @@ The project follows a standard Cypress structure with key elements organized as 
 2.  Add necessary variables (Example):
     ```env
     # .env
-    CYPRESS_BASE_URL=[https://qa.myapp.com](https://qa.myapp.com)
-    TEST_USERNAME=my_test_user
-    TEST_PASSWORD=my_secure_pass
+    SUCCESS_USERNAME=standard_user
+    SUCCESS_PASSWORD=secret_sauce
+    FAIL_USERNAME=wrong_user
+    FAIL_PASSWORD=wrong_password
     ```
 
 ### 3. Running Automation Tests
@@ -75,19 +82,17 @@ Run all tests in Headless mode (via Terminal):
 
 | Command | Description |
 | :--- | :--- |
-| `npx cypress run` | Runs all tests with video recording enabled (default behavior). |
-| `npx cypress run --config video=false` | **Runs all tests without video recording** (faster execution). |
-| `npx cypress open` | Opens the Test Runner GUI for interactive testing and debugging. |
+| `npm run cypress:run-no-video` | **Runs all tests without video recording** (faster execution). |
+| `npm run cypress:open` | Opens the Test Runner GUI for interactive testing and debugging. |
 
 ---
 
 ## 📝 Manual Test Cases
 
-In addition to automated tests, comprehensive Manual Test Cases have been systematically documented to cover **[ระบุขอบเขตการทดสอบ เช่น "Requirements that are difficult to automate or critical edge cases"]**.
+Manual Test Cases have been documented to cover specific validation and user experience flows. The scope of manual testing was focused primarily on the Login Page.
 
 **🌐 Link to Manual Test Cases (Google Sheets):**
-[Insert the link to your Google Sheet Test Cases here]
-*(Note: Please ensure the link access permission is set to "Anyone with the link" for review.)*
+https://docs.google.com/spreadsheets/d/1KajMcFIM-DAswB_lGCLtwTJqNz3KFeLW58RPH5nTNBo/edit?usp=drive_link
 
 ---
 
@@ -95,6 +100,5 @@ In addition to automated tests, comprehensive Manual Test Cases have been system
 
 If you have any questions about this project, the test cases, or the code implementation, please feel free to reach out:
 
-* **Name:** [Your Name]
-* **Email:** [Your Email Address]
-* **LinkedIn:** [Your LinkedIn Profile Link]
+* **Name:** Narongton H.
+* **Email:** Narongton593@gmail.com

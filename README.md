@@ -1,14 +1,14 @@
-# 📄 Swag Labs Login testing
+# Swag Labs Login testing
 
 [![Test Cases](https://img.shields.io/badge/Test%20Cases-Google%20Sheets-blue)](https://docs.google.com/spreadsheets/d/1KajMcFIM-DAswB_lGCLtwTJqNz3KFeLW58RPH5nTNBo/edit?usp=drive_link)
 
 ---
 
-## 🚀 Overview
+## Overview
 
 This project serves as a comprehensive demonstration of my Software Testing skills, encompassing both **Automated Testing** (E2E) and **Manual Test Case Management**. The primary objective is to test the **Login Process on a Demo Application"]**.
 
-### 🎯 Project Highlights
+### Project Highlights
 
 * **Cypress E2E Automation:** Developed robust test suites covering key application workflows.
 * **Best Practices:** Implemented **Environment Variables** using the `.env` file and accessed them via `Cypress.env()` for secure configuration management.
@@ -16,7 +16,7 @@ This project serves as a comprehensive demonstration of my Software Testing skil
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Category | Tool | Purpose |
 | :--- | :--- | :--- |
@@ -28,30 +28,29 @@ This project serves as a comprehensive demonstration of my Software Testing skil
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 The project follows a standard Cypress structure with key elements organized as follows:
-
+```
 .
 |-- cypress/
-|   |-- downloads/          # 🚫 Ignored by Git (Files downloaded during tests)
+|   |-- downloads/          # Ignored by Git (Files downloaded during tests)
 |   |-- e2e/                # E2E Test Scripts (.cy.js)
-|   |-- fixtures/           # JSON files for storing reusable Test Data
-|   |-- support/            # Custom Commands and global configurations
-|   |-- videos/             # 🚫 Ignored by Git (Test recording files)
-|   `-- screenshots/        # 🚫 Ignored by Git (Files captured on failure)
+|   |-- fixtures/           
+|   `-- support/            # Custom Commands and global configurations 
 |
-|-- node_modules/           # 🚫 Ignored by Git (Project dependencies)
+|-- node_modules/           # Ignored by Git (Project dependencies)
 |
-|-- .env                    # 🔒 Ignored by Git (Sensitive Environment Variables)
+|-- .env                    # Ignored by Git (Sensitive Environment Variables)
 |-- .gitignore              # Defines files and folders to ignore
 |-- cypress.config.js       # Main Cypress configuration and env loading logic
 |-- package.json            # Defines dependencies and custom npm scripts
 `-- package-lock.json       # Locks dependency versions for consistent builds
+```
 
 ---
 
-## ⚙️ Setup and Run Instructions
+## Setup and Run Instructions
 
 ### 1. Installation
 
@@ -90,16 +89,16 @@ Run all tests in Headless mode (via Terminal):
 
 ---
 
-## 📝 Manual Test Cases
+## Manual Test Cases
 
 Manual Test Cases have been documented to cover specific validation and user experience flows. The scope of manual testing was focused primarily on the Login Page.
 
-**🌐 Link to Manual Test Cases (Google Sheets):**
+**Link to Manual Test Cases (Google Sheets):**
 https://docs.google.com/spreadsheets/d/1KajMcFIM-DAswB_lGCLtwTJqNz3KFeLW58RPH5nTNBo/edit?usp=drive_link
 
 ---
 
-## 🙋 Contact
+## Contact
 
 If you have any questions about this project, the test cases, or the code implementation, please feel free to reach out:
 

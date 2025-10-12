@@ -1,8 +1,6 @@
 # 📄 Swag Labs Login testing
 
-[![Cypress Tests](https://img.shields.io/badge/End--to--End%20Testing-Cypress-green)](https://www.cypress.io/)
-[![Language](https://img.shields.io/badge/Language-JavaScript-yellow)]()
-[![Test Cases](https://img.shields.io/badge/Test%20Cases-Google%20Sheets-blue)](ใส่ลิงก์ Google Sheet Test Case ที่นี่)
+![Test Cases](https://docs.google.com/spreadsheets/d/1KajMcFIM-DAswB_lGCLtwTJqNz3KFeLW58RPH5nTNBo/edit?usp=sharing)
 
 ---
 

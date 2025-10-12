@@ -46,6 +46,7 @@ The project follows a standard Cypress structure with key elements organized as 
 |-- cypress.config.js       # Main Cypress configuration and env loading logic
 |-- package.json            # Defines dependencies and custom npm scripts
 `-- package-lock.json       # Locks dependency versions for consistent builds
+
 ---
 
 ## ⚙️ Setup and Run Instructions

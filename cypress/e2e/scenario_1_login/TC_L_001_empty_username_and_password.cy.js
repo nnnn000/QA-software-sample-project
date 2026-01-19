@@ -138,7 +138,8 @@ describe('TC_L_001_empty_username_and_empty_password', () => {
 
   it('Should show massage "Epic sadface: Username is required"', () => {
     cy.get(element_button_login_TC_L_001).click()
-    cy.get(element_message_above_login_button_TC_L_001).should("contain", expected_error_message_empty_username_and_empty_password_TC_L_001)
+    cy.get(element_message_above_login_button_TC_L_001).should("contain", 
+      expected_error_message_empty_username_and_empty_password_TC_L_001)
   })
   
 })
